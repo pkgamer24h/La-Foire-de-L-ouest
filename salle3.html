@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Escape Game - Salle 1 : Le Bureau</title>
+<link rel="stylesheet" href="/assets/css/style3.css">
+</head>
+<body>
+<header class="entete">
+<h1>Salle 1 : Le Bureau du Professeur</h1>
+<p>Trouvez le code à 2 chiffres pour déverrouiller la porte.</p>
+</header>
+<main class="conteneur-jeu">
+
+<section class="scene">
+<img src="./assets/img/bureau.jpg" alt="Un vieux bureau en bois avec des tiroirs" class="decor">
+
+<div class="indice-cache position-note" title="Une note froissée">
+<span class="point-interet">?</span>
+<p class="bulle-indice">Premier chiffre du code : <strong>8</strong></p>
+</div>
+
+
+</div>
+</section>
+
+<aside class="carnet">
+<h2>Carnet d'enquête</h2>
+<details>
+<summary>Besoin d'un coup de main ?</summary>
+<p>Survolez les points d'interrogation sur l'image pour découvrir les deux chiffres du cadenas.</p>
+</details>
+</aside>
+
+<section class="cadenas">
+<h2>Cadenas de la porte</h2>
+<p>Sélectionnez la bonne combinaison :</p>
+<form>
+<fieldset>
+<legend>Choisissez le code</legend>
+<input type="radio" id="code-12" name="code">
+<label for="code-12">12</label>
+<input type="radio" id="code-46" name="code">
+<label for="code-46">46</label>
+<input type="radio" id="code-89" name="code">
+<label for="code-89">89</label>
+
+<div class="porte-verrouillee">
+<p>La porte est verrouillée...</p>
+</div>
+<div class="porte-ouverte">
+<p><strong>Clic !</strong> Le cadenas s'ouvre !</p>
+<a href="/salle4.html" class="bouton-suivant">Entrer dans la Salle 2</a>
+</div>
+</fieldset>
+</form>
+</section>
+</main>
+<footer class="pied-page">
+<p><small>Projet Web 1 - Techniques d'intégration multimédia</small></p>
+</footer>
+</body>
+</html>

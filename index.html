@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>la foire de l'Ouest</title>
+<link rel="stylesheet" href="/assets/css/style.css">
+</head>
+<body>
+<header class="entete">
+<h1>Le Désert</h1>
+<p>Trouvez le code </p>
+</header>
+<main class="conteneur-jeu">
+
+<section class="scene">
+<img src="/assets/image/Image1.png" alt="Un vieux bureau en bois avec des tiroirs" class="decor">
+
+<div class="indice-cache position-note" title="Une note froissée">
+<span class="point-interet">?</span>
+<p class="bulle-indice">Premier chiffre du code : <strong>4</strong></p>
+</div>
+
+<div class="indice-cache position-livre" title="Un vieux grimoire">
+<span class="point-interet">?</span>
+<p class="bulle-indice">Deuxième chiffre : le nombre de balises de titre en HTML (h1 à h...)</p>
+</div>
+</section>
+
+<aside class="carnet">
+<h2>Carnet d'enquête</h2>
+<details>
+<summary>Besoin d'un coup de main ?</summary>
+<p>l<strong>a</strong> <strong>F</strong>oire de <strong>W</strong>esley <strong>e</strong>st d<strong>e</strong>venue ouver<strong>t</strong>e au count<strong>r</strong>y</p>
+</details>
+</aside>
+
+<section class="cadenas">
+<h2>Cadenas de la porte</h2>
+<p>Sélectionnez la bonne combinaison :</p>
+<form>
+<fieldset>
+<legend>Choisissez le code</legend>
+<input type="radio" id="code-WAFTERS" name="code">
+<label for="code-WAFTERS">WAFTERS</label>
+<input type="radio" id="code-FARWEST" name="code">
+<label for="code-FARWEST">FARWEST</label>
+<input type="radio" id="code-WRAFEST" name="code">
+<label for="code-WRAFEST">WRAFEST</label>
+
+<div class="porte-verrouillee">
+<p>La porte est verrouillée...</p>
+</div>
+<div class="porte-ouverte">
+<p><strong>Clic !</strong> Le cadenas s'ouvre !</p>
+<a href="/salle2.html" class="bouton-suivant">Entrer dans la Salle 2</a>
+</div>
+</fieldset>
+</form>
+</section>
+</main>
+<footer class="pied-page">
+<p><small>Projet Web 1 - Techniques d'intégration multimédia</small></p>
+</footer>
+</body>
+</html>

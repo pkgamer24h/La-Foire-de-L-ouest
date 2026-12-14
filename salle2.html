@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La ville</title>
+<link rel="stylesheet" href="/assets/css/style2.css">
+</head>
+<body>
+<header class="entete">
+<h1>Salle 2 : La ville</h1>
+<p>Trouvez le nombre pour déverrouiller la prochaine salle.</p>
+</header>
+<main class="conteneur-jeu">
+
+<section class="scene">
+<img src="assets/image/Image2.png" alt="Un vieux bureau en bois avec des tiroirs" class="decor">
+
+<div class="indice-cache position-note" title="Une note froissée">
+<span class="point-interet">?</span>
+<p class="bulle-indice">Compte le nombe totale de pattes de cheval même ceux que tu vois pas</p>
+</div>
+
+<div class="indice-cache position-livre" title="Un vieux grimoire">
+<span class="point-interet">?</span>
+<p class="bulle-indice">Le Nombre de poteau blanc</p>
+</div>
+</section>
+
+<aside class="carnet">
+<h2>Carnet d'enquête</h2>
+<details>
+<summary>Besoin d'un coup de main ?</summary>
+<p>Combine ce que tu as</p>
+</details>
+</aside>
+
+<section class="cadenas">
+<h2>Cadenas de la porte</h2>
+<p>Sélectionnez la bonne combinaison :</p>
+<form>
+<fieldset>
+<legend>Choisissez le code</legend>
+<input type="radio" id="code-23" name="code">
+<label for="code-23">23</label>
+<input type="radio" id="code-168" name="code">
+<label for="code-168">168</label>
+<input type="radio" id="code-24" name="code">
+<label for="code-24">24</label>
+
+<div class="porte-verrouillee">
+<p>La porte est verrouillée...</p>
+</div>
+<div class="porte-ouverte">
+<p><strong>Clic !</strong> Le cadenas s'ouvre !</p>
+<a href="/salle3.html" class="bouton-suivant">Entrer dans la Salle 3</a>
+</div>
+</fieldset>
+</form>
+</section>
+</main>
+<footer class="pied-page">
+<p><small>Projet Web 1 - Techniques d'intégration multimédia</small></p>
+</footer>
+</body>
+</html>

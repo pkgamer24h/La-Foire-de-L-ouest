@@ -1,0 +1,149 @@
+
+* {
+ box-sizing: border-box;
+}
+body {
+ font-family: Arial, Helvetica, sans-serif;
+ background-color: #1a1a1a;
+ color: #f0f0f0;
+ margin: 0;
+ padding: 20px;
+ line-height: 1.5;
+}
+
+.entete,
+.conteneur-jeu,
+.pied-page {
+ width: 90%;
+ max-width: 800px;
+ margin-left: auto;
+ margin-right: auto;
+}
+.entete {
+ text-align: center;
+ border-bottom: 2px solid #444;
+ padding-bottom: 15px;
+ margin-bottom: 20px;
+}
+
+.scene {
+ position: relative;
+ width: 100%;
+ border: 3px solid #555;
+ border-radius: 8px;
+ overflow: hidden;
+ margin-bottom: 20px;
+}
+.decor {
+ display: block;
+ width: 100%;
+ height: auto;
+}
+.indice-cache {
+ position: absolute;
+ z-index: 10;
+}
+
+.position-note {
+ top: 60%;
+ left: 25%;
+}
+.position-livre {
+ top: 40%;
+ left: 70%;
+}
+.point-interet {
+ display: inline-block;
+ width: 30px;
+ height: 30px;
+ background-color: #e63946;
+ color: #ffffff;
+ text-align: center;
+ font-weight: bold;
+ border-radius: 50%;
+ border: 2px solid #ffffff;
+}
+
+.bulle-indice {
+ display: none;
+ background-color: #000000;
+ color: #ffffff;
+ padding: 10px;
+ border: 1px solid #e63946;
+ border-radius: 5px;
+ width: 200px;
+ margin-top: 5px;
+}
+
+.point-interet:hover + .bulle-indice {
+ display: block;
+}
+
+.carnet {
+ background-color: #2a2a2a;
+ padding: 15px;
+ border-radius: 8px;
+ margin-bottom: 20px;
+}
+summary {
+ font-weight: bold;
+ color: #f4a261;
+}
+
+.cadenas {
+ background-color: #2a2a2a;
+ padding: 20px;
+ border-radius: 8px;
+}
+fieldset {
+ border: 1px solid #666;
+ padding: 15px;
+}
+label {
+ display: inline-block;
+ margin-right: 15px;
+ padding: 8px 15px;
+ background-color: #444;
+ border-radius: 4px;
+}
+label:hover {
+ background-color: #666;
+}
+
+.porte-verrouillee {
+ display: block;
+ margin-top: 15px;
+ color: #e63946;
+}
+.porte-ouverte {
+ display: none;
+ margin-top: 15px;
+ padding: 15px;
+ background-color: #1d3557;
+ border: 2px solid #457b9d;
+ border-radius: 5px;
+}
+
+#code-FARWEST:checked ~ .porte-verrouillee {
+ display: none;
+}
+#code-FARWEST:checked ~ .porte-ouverte {
+ display: block;
+}
+.bouton-suivant {
+ display: inline-block;
+ background-color: #2a9d8f;
+ color: #ffffff;
+ text-decoration: none;
+ padding: 10px 20px;
+ border-radius: 5px;
+ font-weight: bold;
+}
+.bouton-suivant:hover {
+ background-color: #21867a;
+}
+.pied-page {
+ text-align: center;
+ margin-top: 30px;
+ color: #888;
+}
